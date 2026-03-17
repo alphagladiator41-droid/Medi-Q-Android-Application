@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "592076492269",
+    "project_id": "medi-q-21954",
+    "storage_bucket": "medi-q-21954.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:592076492269:android:6780400bb67630abe32be4",
+        "android_client_info": {
+          "package_name": "com.example.medi_q"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCQ9S8M-yusU31_vPN1taE-Q4MpK9UrNiI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Medi-Q</string>
+    <string name="title_activity_role_card">RoleCard</string>
+    <string name="title_activity_login_screen">LoginScreen</string>
+    <string name="title_activity_about_screen">AboutScreen</string>
+    <string name="title_activity_splash_screen">splash_screen</string>
+</resources>
